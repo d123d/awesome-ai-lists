@@ -1,0 +1,14 @@
+{
+  "name": "awesome-ai-lists",
+  "snapshot": "2026-12-16",
+  "purpose": "Index of all d123d awesome lists; agent reads this first, follows link by job.",
+  "lists": [
+    {"id": "awesome-ai-stuff", "url": "https://github.com/d123d/awesome-ai-stuff", "public": true, "sublists": ["awesome-ai-free-cloud-providers","awesome-ai-cloud-providers","awesome-ai-local-models","awesome-ai-engines-inference-harness","awesome-ai-routers","awesome-ai-benchmarks","awesome-ai-skills","awesome-ai-tools"]},
+    {"id": "awesome-dnd", "url": "https://github.com/d123d/awesome-dnd", "public": true},
+    {"id": "dnd-skills", "url": "https://github.com/d123d/dnd-skills", "public": true},
+    {"id": "ai-whippers", "url": "https://github.com/d123d/ai-whippers", "public": true},
+    {"id": "hive.mind-seed", "url": "https://github.com/d123d/hive.mind-seed", "public": true},
+    {"id": "awesome-ai-tools", "public": false, "note": "access required"},
+    {"id": "awesome-forgotten-realms", "public": false, "note": "archived, merged Nov 2026"}
+  ]
+}
